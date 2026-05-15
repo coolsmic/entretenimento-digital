@@ -1,0 +1,67 @@
+#titulo1 {
+    font-family:'Times New Roman', Times, serif;
+    font-size: 32px;
+    margin: 1;
+    text-align: center;
+    color:darkred;
+}
+
+.texto {
+    font-family:'Times New Roman', Times, serif;
+    font-size: 12px;
+    margin: 0.5em;
+    text-align: justify;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    margin: 3px;
+    flex-direction: row;
+    justify-content: center;
+    padding: 10px;
+    gap: 25px;
+}
+
+.esquerda {
+    width: 100%;
+    margin: 2;
+    flex-grow: 1;
+    padding: 1;
+    border: 1px solid black right;
+    justify-content: center;
+    align-items: center;
+}
+
+.direita {    
+    width: 100%;
+    margin: 2;
+    flex-grow: 1;
+   justify-content: center;
+    align-items: center;
+}
+
+.centro {
+   
+    width: 100%;
+    margin: 2px;
+    flex-grow: 2;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.imagem {
+    width: 60%;
+    display: flex;
+    text-align: center;
+    margin: 5px 25px;
+}
+
+#galeria {
+    display: flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:space-between;
+    margin: 1;
+}
